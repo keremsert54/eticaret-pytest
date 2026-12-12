@@ -14,10 +14,10 @@
 <a name="english"></a>
 ## 🇬🇧 English Description
 
-### 🎯 Purpose & Overview
+### Purpose & Overview
 **E-Commerce Cart Test Automation: FastAPI & Pytest** is a comprehensive test automation suite and backend service individually developed for a realistic E-Commerce Cart System under the scope of Software Quality Assurance. The project demonstrates a strong understanding of Test-Driven Development (TDD) principles, test isolation strategies, and automated quality assurance processes designed to ensure reliability, prevent regressions, and maintain high code quality.
 
-### 📌 Project Highlights & Core Scope
+### Project Highlights & Core Scope
 - **Unit Testing:** Validation of core business logic, discount rules, and cart operations.
 - **Integration Testing:** End-to-end API endpoint verification using FastAPI's `TestClient`.
 - **Boundary Value Analysis (BVA):** Rigorous edge-case testing for zero values, negative quantities, stock depletion limits, and threshold conditions.
@@ -26,7 +26,7 @@
 - **Database Isolation:** Clean and isolated execution environments achieved using dedicated `pytest` fixtures with in-memory SQLite instances.
 - **Code Coverage Analysis:** Achieved **91% total code coverage** tracked via `pytest-cov`.
 
-### 🛠️ Technical Stack
+### Technical Stack
 - **Framework:** FastAPI (Modern Python web framework)
 - **Database & ORM:** SQLAlchemy with SQLite
 - **Data Validation:** Pydantic v2
@@ -39,10 +39,10 @@
 <a name="türkçe"></a>
 ## 🇹🇷 Türkçe Açıklama
 
-### 🎯 Proje Amacı ve Özet
+### Proje Amacı ve Özet
 **E-Commerce Cart Test Automation: FastAPI & Pytest**, Yazılım Kalite Güvence prensipleri doğrultusunda gerçekçi bir E-Ticaret Sepet Sistemi için bireysel olarak geliştirilmiş uçtan uca test otomasyon paketi ve backend servis projesidir. Proje; Test Odaklı Geliştirme (TDD) prensiplerini, test izolasyon stratejilerini ve kod kalitesini koruyarak regresyonları önleyen otomatize kalite güvence süreçlerini vurgulamaktadır.
 
-### 📌 Proje Kapsamı ve Öne Çıkan Süreçler
+### Proje Kapsamı ve Öne Çıkan Süreçler
 - **Birim (Unit) Testler:** Temel iş mantıklarının, indirim kurallarının ve sepet hesaplama adımlarının doğrulanması.
 - **Entegrasyon Testleri:** FastAPI `TestClient` kullanılarak API uç noktalarının (endpoints) uçtan uca test edilmesi.
 - **Sınır Değer Analizi (Boundary Value Analysis - BVA):** Sıfır ve negatif miktar girdileri, stok sınırları ve sınır durumların (*edge cases*) detaylı analizi.
@@ -51,7 +51,7 @@
 - **Veri Tabanı İzolasyonu:** `pytest` fikstürleri (*fixtures*) ve bellek içi (in-memory) SQLite kullanılarak temiz ve izole test ortamının sağlanması.
 - **Kod Kapsama Analizi (Code Coverage):** `pytest-cov` ile **%91 genel kapsama oranına** ulaşılması.
 
-### 🛠️ Teknoloji Yığını
+### Teknoloji Yığını
 - **Web Framework:** FastAPI
 - **Veri Tabanı & ORM:** SQLAlchemy, SQLite
 - **Veri Doğrulama:** Pydantic v2
@@ -61,7 +61,7 @@
 
 ---
 
-## 📌 Project Architecture / Proje Mimarisi
+## Project Architecture / Proje Mimarisi
 
 ```text
 eticaret-pytest/
@@ -87,14 +87,14 @@ eticaret-pytest/
 ├── requirements.txt                  # Python dependencies
 └── README.md                         # Documentation
 
-🧪 Testing & CI/CD / Test & Otomasyon
+ Testing & CI/CD / Test & Otomasyon
 # Run all test suites / Tüm testleri çalıştırın:
 pytest -v
 
 # Run with detailed coverage report / Coverage raporu oluşturarak çalıştırın:
 pytest --cov=app --cov-report=html
 
-🚀 Installation & Setup / Kurulum ve Çalıştırma
+Installation & Setup / Kurulum ve Çalıştırma
 1.Clone the Repository / Repozitoyu Klonlayın
 git clone [https://github.com/keremsert54/eticaret-pytest.git](https://github.com/keremsert54/eticaret-pytest.git)
 cd eticaret-pytest
@@ -112,7 +112,7 @@ pip install -r requirements.txt
 4.Run Test Suite / Testleri Çalıştırın
 pytest -v
 
-👤 Developer / Geliştirici
+Developer / Geliştirici
 Kerem Sert
 
 Information Systems Engineering Student at Piri Reis University (3rd Year)
