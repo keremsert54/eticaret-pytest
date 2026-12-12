@@ -1,4 +1,4 @@
-# 🛒 E-Commerce Cart Test Automation: FastAPI & Pytest
+# E-Commerce Cart Test Automation: FastAPI & Pytest
 
 [![CI / Pytest & Coverage](https://github.com/keremsert54/eticaret-pytest/actions/workflows/tests.yml/badge.svg)](https://github.com/keremsert54/eticaret-pytest/actions)
 ![Python Version](https://img.shields.io/badge/python-3.11-blue.svg)
